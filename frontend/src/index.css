@@ -1,0 +1,25 @@
+/* Reset margin */
+body {
+    margin: 0;
+  
+    /* Handwriting Font */
+    font-family: 'Patrick Hand', cursive;
+  
+    /* Font smoothing for better rendering */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  
+    background-color: #121212; /* Dark background */
+    color: #ffffff;
+    min-height: 100vh;
+  }
+  
+  /* Code font stays monospace */
+  code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+  }
+  
+  /* Optional: Apply handwriting font to headings */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Patrick Hand', cursive;
+  }
